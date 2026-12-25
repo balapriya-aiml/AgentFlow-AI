@@ -1,0 +1,6 @@
+{
+  "name": "AgentFlow AI – Intelligent AI Agent & Automation Platform",
+  "description": "An interactive AI agent and workflow automation platform demonstrating task understanding, Gemini function calling, tool execution, session memory, and safety guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
